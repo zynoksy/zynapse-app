@@ -8,4 +8,4 @@
 
 ## Android screenshots
 
-The five WebP files in `screenshots/` show Home, Progress, Craving Support, Journal, and the fox companion. They were captured on an isolated Android emulator using Zynapse 1.0.0 closed-test build 17. The profile, streak, and journal entries use demo data. The full-screen captures were resized to 720 × 1280 and compressed for the README.
+The five WebP images in `screenshots/` show the signed Android build 20 on an emulator with demo data. They cover goal categories, the daily overview, savings progress, personal challenges, and a journey level. The captures are resized to 540 × 960 for the README.

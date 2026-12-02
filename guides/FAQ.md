@@ -1,41 +1,19 @@
 # Frequently asked questions
 
-**Is Zynapse publicly released?**
+## Where can I get Zynapse?
 
-Zynapse is in development. This repository provides product information and support; app distribution is managed separately from GitHub.
+Download it for Android from [Google Play](https://play.google.com/store/apps/details?id=com.zynapse.app&hl=ln).
 
-**Can I use it without an account?**
+## What can I track?
 
-Core habit tracking and reflection work locally as a guest. Optional accounts and Premium flows exist, but production configuration and service availability are unverified.
+Use presets for goals such as reading, focus, screen time, routines, and savings, or create your own. Check in using pages, minutes, amounts, checklists, or a simple completion. Free tracking supports unlimited goals.
 
-**Does local-first mean the app never connects to the internet?**
+## Do I need an account?
 
-No. Core records are kept on the device, but optional accounts, purchases, ads, diagnostics and other integrations may use the network. This preview is not represented as entirely network-free or end-to-end encrypted. See the [product privacy policy](https://zynapse.zynoks.com/privacy) and the release limitations before choosing optional services.
+Core tracking and journaling work locally without an account. Premium offers optional account backup and restore. See [backup and restore](BACKUP_AND_RESTORE.md) before changing devices or clearing app data.
 
-**How many habits can I track?**
+## What languages are supported?
 
-The current free interface allows up to three habits. Do not assume Premium purchasing is available until a release explicitly verifies it.
+Zynapse supports English, French, and Arabic. Reopen the app after changing languages if the layout direction has not updated.
 
-**Does recording a slip reset my streak?**
-
-Not automatically. The logging flow lets you record a slip separately from choosing a reset.
-
-**Can I restore an exported file?**
-
-There is no in-app import for the partial habits/journal/profile export. See [backup and restore](BACKUP_AND_RESTORE.md).
-
-**Can I use it on several devices at once?**
-
-There is no verified conflict-safe multi-device workflow. Optional cloud backup uses whole snapshots and does not merge simultaneous edits.
-
-**Which languages are included?**
-
-English, French and Arabic are implemented. Arabic direction changes can require a restart. All screens and physical-device combinations have not been exhaustively reviewed.
-
-**Are the images screenshots?**
-
-The three Android captures are real screenshots with isolated demo data. The cover and social preview are generated promotional artwork with no invented app interface. See [image provenance](../assets/IMAGES.md).
-
-**Is the application open source?**
-
-No application source is published in this repository. A public product page does not grant rights to private source or bundled software. See [rights and credits](../RIGHTS.md).
+For help, see [troubleshooting](TROUBLESHOOTING.md) or [support](../SUPPORT.md).

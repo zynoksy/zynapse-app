@@ -1,15 +1,5 @@
-# Development status
+# Android release
 
-This repository contains product information and support. App distribution is managed separately from GitHub.
+Zynapse is available on [Google Play](https://play.google.com/store/apps/details?id=com.zynapse.app&hl=ln). Choose a preset or custom goal, track pages, minutes, or amounts, and review your check-ins in one daily overview. Personal challenges and check-ins earn XP as you progress.
 
-## Android preview
-
-The current preview includes keyboard-aware setup, the first-time app guide, the warm paper/clay interface, habit tracking, coping tools, journaling, progress, companion interactions and notification/progress fixes.
-
-Internal emulator checks cover setup, saved data after restart, the app guide, companion interactions, and notification handling after progress resets and deletion. These checks do not establish broad device support or a stable public launch.
-
-## Current limits
-
-Physical-device testing, broader locale and cosmetic combinations, production account sync, purchase/advertising setup, and complete backup/restore remain unverified or incomplete. Some craving counters differ across screens. No iOS or desktop release is verified.
-
-See [data guidance](guides/BACKUP_AND_RESTORE.md) and [rights](RIGHTS.md).
+Read the [getting started guide](guides/GETTING_STARTED.md) or contact [support](SUPPORT.md).
